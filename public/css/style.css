@@ -1,0 +1,164 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #92664A;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.container {
+    max-width: 800px;
+    padding: 20px;
+    border: 1px solid black;
+    background-color: #EEB38C;
+    width: 100%;
+}
+
+
+h1 {
+    text-align: center;
+    font: italic bold 40px/1.5 Arial, sans-serif;
+}
+
+
+
+
+.books-form {
+    margin-bottom: 20px;
+}
+
+
+ .form-group {
+    margin-bottom: 20px;
+}
+
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+
+input[type="text"],
+input[type="number"],
+input[type="date"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus {
+    outline: none;
+    border-color: #5A270F;
+    box-shadow: 0 0 5px rgba(255, 177, 228, 0.5);
+}
+
+
+.btn-submit {
+    padding: 10px 20px;
+    border: 1px solid black;
+    background-color: #5A270F;
+    cursor: pointer;
+}
+
+
+.btn-submit:hover {
+    background-color: #7a3f1f;
+}
+
+
+ .books-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+.books-table th, .books-table td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.books-table th {
+    background-color: #ffd9fe;
+    font-weight: bold;
+    border-bottom: 2px solid #ccc;
+}
+
+.books-table tr:nth-child(even) {
+    background-color: #fff0f8;
+}
+
+.books-table tr:hover {
+    background-color: #7a3f1f;
+}
+
+
+ .btn-edit, .btn-delete {
+    padding: 5px 10px;
+    border: 1px solid black;
+    background-color: #5A270F;
+    text-decoration: none;
+    cursor: pointer;
+    margin-right: 5px;
+    border-radius: 20px;
+}
+
+.btn-primary {
+    padding: 10px 20px;
+    border: 1px solid black;
+    background-color: #5A270F;
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 25px;
+    display: inline-block;
+    transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #7a3f1f;
+}
+
+.btn-secondary {
+    padding: 10px 20px;
+    border: 1px solid black;
+    background-color: #e0e0e0;
+    color: #333;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 25px;
+    display: inline-block;
+    transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #d0d0d0;
+}
+
+
+.btn-edit:hover, .btn-delete:hover {
+    background-color: #5A270F;
+}
+
+
+.btn-delete {
+    color: black;
+}
