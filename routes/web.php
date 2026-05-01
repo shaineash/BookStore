@@ -5,10 +5,6 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\BookController;
 
 Route::get('/', function () {
-    abort(404);
-});
-
-Route::get('/books', function () {
     return view('welcome_books');
 });
 
